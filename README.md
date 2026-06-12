@@ -8,7 +8,6 @@ Simple setup guide for running the Django project locally with PostgreSQL.
 ### 1. Download project, create virtual environment, install requirements
 
 ```bash
-git clone https://github.com/PythonHubStudio/Django-4-course-Home.git
 cd Django-4-course-Home
 python3 -m venv .venv
 source .venv/bin/activate
